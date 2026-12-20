@@ -8,7 +8,11 @@
 
 **SqlPulse** is a productivity extension for SQL Server Management Studio that adds query history, result grid filtering, SQL code analysis, execution plan comparison, live SQL profiling, workspace management, and safety features to SSMS.
 
-### What's New — v0.1.312 (2026-11-11)
+### What's New — v0.1.315 (2026-12-20)
+
+- **Fix:** the SqlPulse submenu (Filter Grid, Save As, Copy As) was missing from the Results Grid right-click menu ([#6](https://github.com/IstvanSafar/SqlPulse/issues/6)).
+
+**v0.1.312 (2026-11-11)**
 
 - **New: server load in the watermark** — `{cpu}` shows SQL Server CPU and `{blocked}` the number of blocked requests (only while something is blocked). Opt-in switch, read every 30 seconds over a separate connection; needs `VIEW SERVER STATE`. See [Server load](#server-load-cpu-and-blocked).
 - **Fix:** watermark text that is taller than the editor now shrinks to fit instead of cutting off the last lines.

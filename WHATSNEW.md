@@ -1,4 +1,14 @@
-﻿# What's New in SqlPulse
+# What's New in SqlPulse
+
+**v0.1.315 - 2026-12-20**
+
+---
+
+### Fixed
+- **SqlPulse submenu missing from the Results Grid right-click menu** (Filter Grid, Save As, Copy As),
+  in every SSMS version (GitHub issue #6).
+
+---
 
 **v0.1.312 - 2026-11-11**
 
